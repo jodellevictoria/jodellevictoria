@@ -36,4 +36,4 @@ I'm curious about the intersection of technology and creativity, and I'd love to
 
 Most of my professional contributions have been to private enterprise repositories. This profile is a space for personal projects, technical experimentation and continuous learning.
 
-### 📍 Currently open to software engineering opportunities in Canada.
+### 📍 Currently open to software development opportunities in Canada.
