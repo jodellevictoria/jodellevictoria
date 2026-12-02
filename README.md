@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Jodelle! 👋
 
-<!--
-**jodellevictoria/jodellevictoria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full Stack Developer with a Bachelor's degree in Software Engineering from ÉTS, based in the Greater Toronto Area, Canada.
 
-Here are some ideas to get you started:
+My professional experience includes developing enterprise SaaS applications, content management systems, e-commerce solutions, notification systems and analytics integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Frontend:** Vue.js, Nuxt, TypeScript, JavaScript
+- **Backend:** PHP, CakePHP, Node.js, Express
+- **Databases:** MySQL, SQL
+- **Tools & Platforms:** Git, Docker, Microsoft Power Platform, SharePoint, GA4
+
+### Currently Exploring
+
+- C# and .NET
+- Java and Spring Boot
+- Software architecture and system design
+- Cloud computing and generative AI
+
+### Beyond Software
+
+I'm passionate about music, DJing, sports and creative technology. I'm particularly interested in opportunities that bring software engineering and creativity together.
+
+### About My Repositories
+
+Most of my professional contributions have been to private enterprise repositories. This profile is where I share personal projects, technical experiments and ongoing learning.
+
+Currently open to software engineering opportunities in Canada.
